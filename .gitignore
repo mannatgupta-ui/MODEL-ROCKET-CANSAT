@@ -1,2 +1,7 @@
+node_modules/
 __pycache__/
-*.pyc
+*.log
+*.txt
+*.timestamp-*
+dist/
+.env
